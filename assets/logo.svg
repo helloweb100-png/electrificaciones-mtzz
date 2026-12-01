@@ -1,0 +1,6 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Electrificaciones MTZZ">
+ <rect width="100" height="100" rx="22" fill="#07070A"/>
+ <circle cx="50" cy="50" r="40" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="10.47 10.47"/>
+ <circle cx="50" cy="50" r="31" fill="none" stroke="#fff" stroke-width="7"/>
+ <polygon points="64,4 33,54 50,54 36,97 69,43 52,43" fill="#FFB000" stroke="#07070A" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
